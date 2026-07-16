@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ricardo
 
-<!--
-**rmapmoreira/rmapmoreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a PhD-trained physicist transitioning into data science and Python development. 
+My background includes scientific computing, data analysis, automation, and 
+density functional theory simulations.
 
-Here are some ideas to get you started:
+## Technical skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, pandas, NumPy, SciPy, scikit-learn
+- Data analysis and visualization
+- SQL
+- Machine learning
+- Scientific computing
+- Git and Linux
+- Quantum ESPRESSO and HPC
+
+## Contact
+
+- [LinkedIn](www.linkedin.com/in/rp-moreirak)
+- [Personal website](https://r-moreira.com/)
